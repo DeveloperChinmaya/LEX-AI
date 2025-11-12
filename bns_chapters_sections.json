@@ -1,0 +1,135 @@
+[
+  {
+    "chapter_number": "CHAPTERI",
+    "chapter_title": "PRELIMINARY",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERII",
+    "chapter_title": "OFPUNISHMENTS",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERIII",
+    "chapter_title": "GENERALEXCEPTIONS",
+    "sections": [
+      "Of right of private defence"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERIV",
+    "chapter_title": "OFABETMENT,CRIMINALCONSPIRACYANDATTEMPT",
+    "sections": [
+      "Of criminal conspiracy",
+      "Of attempt"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERV",
+    "chapter_title": "OFOFFENCESAGAINSTWOMANANDCHILD",
+    "sections": [
+      "Of sexual offences",
+      "Of criminal force and assault against woman",
+      "Of offences relating to marriage",
+      "Of causing miscarriage, etc.",
+      "Of offences against child"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERVI",
+    "chapter_title": "OFOFFENCESAFFECTINGTHEHUMANBODY",
+    "sections": [
+      "Of offences affecting life",
+      "Of hurt",
+      "Of wrongful restraint and wrongful confinement",
+      "Of criminal force and assault",
+      "Of kidnapping, abduction, slavery and forced labour"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERVII",
+    "chapter_title": "OFOFFENCESAGAINSTTHESTATE",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERVIII",
+    "chapter_title": "OFOFFENCESRELATINGTOTHEARMY,NAVYANDAIRFORCE",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERIX",
+    "chapter_title": "OFOFFENCESRELATINGTOELECTIONS",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERX",
+    "chapter_title": "OFOFFENCESRELATINGTOCOIN,CURRENCY-NOTES,BANK-NOTES,ANDGOVERNMENTSTAMPS",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXI",
+    "chapter_title": "OFOFFENCESAGAINSTTHEPUBLICTRANQUILLITY",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXII",
+    "chapter_title": "OFOFFENCESBYORRELATINGTOPUBLICSERVANTS",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXIII",
+    "chapter_title": "OFCONTEMPTSOFTHELAWFULAUTHORITYOFPUBLICSERVANTS",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXIV",
+    "chapter_title": "OF FALSE EVIDENCEAND OFFENCES AGAINSTPUBLICJUSTICE",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXV",
+    "chapter_title": "OF OFFENCES AFFECTINGTHEPUBLIC HEALTH, SAFETY, CONVENIENCE,DECENCYAND MORALS",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXVI",
+    "chapter_title": "OFOFFENCESRELATINGTORELIGION",
+    "sections": []
+  },
+  {
+    "chapter_number": "CHAPTERXVII",
+    "chapter_title": "OFOFFENCESAGAINSTPROPERTY",
+    "sections": [
+      "Of theft",
+      "Of extortion",
+      "Of robbery and dacoity",
+      "Of criminal misappropriation of property",
+      "Of criminal breach of trust",
+      "Of receiving stolen property",
+      "Of cheating",
+      "Of fraudulent deeds and dispositions of property",
+      "Of mischief",
+      "Of criminal trespass"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERXVIII",
+    "chapter_title": "OFOFFENCESRELATINGTODOCUMENTSANDTOPROPERTYMARKS",
+    "sections": [
+      "Of property marks"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERXIX",
+    "chapter_title": "OFCRIMINALINTIMIDATION,INSULT,ANNOYANCE,DEFAMATION,ETC.",
+    "sections": [
+      "Of defamation",
+      "Of breachof contracttoattendonandsupplywantsof helplessperson"
+    ]
+  },
+  {
+    "chapter_number": "CHAPTERXX",
+    "chapter_title": "",
+    "sections": []
+  }
+]
